@@ -90,14 +90,29 @@
         </div>
       </section>
 
+      <section class="bloque" aria-labelledby="t-5">
+        <h2 id="t-5">Cómo lo mantuve en marcha</h2>
+        <div class="cuerpo">
+          <dl class="filas">
+            <div><dt>Servidor</dt><dd>Un VPS con Linux donde los bots corrían día y noche. Cada uno era un servicio de <span translate="no">systemd</span>: arrancaba con la máquina y volvía solo si fallaba.</dd></div>
+            <div><dt>Acceso</dt><dd>Solo por <span translate="no">Tailscale</span>, una red privada entre mis equipos. El puerto de SSH estaba cerrado a internet.</dd></div>
+            <div><dt>Avisos</dt><dd>Un programa propio revisaba los bots cada cinco minutos y me escribía por Telegram si uno se caía o cerraba en pérdida.</dd></div>
+            <div><dt>Copias</dt><dd>Cada noche se guardaban las operaciones en un repositorio privado de GitHub.</dd></div>
+            <div><dt>Contenedores</dt><dd>Usé Docker para las pruebas de otra estrategia y para un programa que recogía señales de Telegram.</dd></div>
+          </dl>
+        </div>
+      </section>
+
       <section class="bloque" aria-labelledby="t-3">
         <h2 id="t-3">Herramientas</h2>
         <div class="cuerpo">
           <dl class="filas">
-            <div><dt>Simulación</dt><dd><ul class="techs"><li><svg class="logo i-python" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#python"/></svg><span translate="no">Python</span></li><li><svg class="logo i-velas" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#velas"/></svg><span translate="no">Freqtrade</span></li><li><svg class="logo i-numba" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#numba"/></svg><span translate="no">Numba</span></li></ul></dd></div>
-            <div><dt>Modelo</dt><dd><ul class="techs"><li><svg class="logo i-grafico" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#grafico"/></svg><span translate="no">LightGBM</span></li></ul></dd></div>
-            <div><dt>Servidor</dt><dd><ul class="techs"><li><svg class="logo i-linux" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#linux"/></svg><span>Linux en un VPS, por SSH</span></li></ul></dd></div>
-            <div><dt>Paneles</dt><dd><ul class="techs"><li><svg class="logo i-fastapi" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#fastapi"/></svg><span translate="no">FastAPI</span></li><li><svg class="logo i-plotly" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#plotly"/></svg><span translate="no">Plotly</span></li></ul></dd></div>
+            <div><dt>Simulación</dt><dd><ul class="techs"><li><svg class="logo i-python" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#python"/></svg><span translate="no">Python</span></li><li><svg class="logo i-velas" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#velas"/></svg><span translate="no">Freqtrade</span></li><li><svg class="logo i-numba" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#numba"/></svg><span translate="no">Numba</span></li></ul></dd></div>
+            <div><dt>Modelo</dt><dd><ul class="techs"><li><svg class="logo i-grafico" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#grafico"/></svg><span translate="no">LightGBM</span></li></ul></dd></div>
+            <div><dt>Servidor</dt><dd><ul class="techs"><li><svg class="logo i-linux" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#linux"/></svg><span>VPS con Linux</span></li><li><svg class="logo i-tailscale" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#tailscale"/></svg><span translate="no">Tailscale</span></li><li><svg class="logo i-servidor" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#servidor"/></svg><span translate="no">systemd</span></li></ul></dd></div>
+            <div><dt>Contenedores</dt><dd><ul class="techs"><li><svg class="logo i-docker" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#docker"/></svg><span translate="no">Docker</span></li></ul></dd></div>
+            <div><dt>Avisos y copias</dt><dd><ul class="techs"><li><svg class="logo i-telegram" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#telegram"/></svg><span translate="no">Telegram</span></li><li><svg class="logo i-github" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#github"/></svg><span translate="no">GitHub</span></li></ul></dd></div>
+            <div><dt>Paneles</dt><dd><ul class="techs"><li><svg class="logo i-fastapi" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#fastapi"/></svg><span translate="no">FastAPI</span></li><li><svg class="logo i-plotly" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#plotly"/></svg><span translate="no">Plotly</span></li></ul></dd></div>
           </dl>
         </div>
       </section>
@@ -115,10 +130,10 @@
       <p>Si tienes un puesto o un proyecto, cuéntamelo por correo.</p>
       <p class="correo"><a href="mailto:daniel23joseph7@gmail.com">daniel23joseph7<wbr>@gmail.com</a></p>
       <p class="redes">
-        <a class="con-logo" href="https://www.linkedin.com/in/joseph-daniel-rios/"><svg class="logo i-linkedin" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#linkedin"/></svg>LinkedIn</a>
-        <a class="con-logo" href="https://github.com/JosephDaniel7"><svg class="logo i-github" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#github"/></svg>GitHub</a>
-        <a class="con-logo" href="https://huggingface.co/Joseph7D"><svg class="logo i-huggingface" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#huggingface"/></svg>Hugging Face</a>
-        <a class="con-logo" href="../assets/CV_Joseph_Rios.pdf" download><svg class="logo i-bajar" aria-hidden="true"><use href="../assets/img/iconos.svg?v=11#bajar"/></svg>Descargar CV</a>
+        <a class="con-logo" href="https://www.linkedin.com/in/joseph-daniel-rios/"><svg class="logo i-linkedin" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#linkedin"/></svg>LinkedIn</a>
+        <a class="con-logo" href="https://github.com/JosephDaniel7"><svg class="logo i-github" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#github"/></svg>GitHub</a>
+        <a class="con-logo" href="https://huggingface.co/Joseph7D"><svg class="logo i-huggingface" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#huggingface"/></svg>Hugging Face</a>
+        <a class="con-logo" href="../assets/CV_Joseph_Rios.pdf" download><svg class="logo i-bajar" aria-hidden="true"><use href="../assets/img/iconos.svg?v=12#bajar"/></svg>Descargar CV</a>
       </p>
     </div>
   </footer>
