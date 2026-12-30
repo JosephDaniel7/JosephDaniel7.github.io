@@ -1,0 +1,8 @@
+Origen de los iconos de iconos.svg
+
+- Logos de tecnologías: Simple Icons, CC0 1.0. https://github.com/simple-icons/simple-icons
+- Hugging Face y Qwen: Lobe Icons, licencia MIT, Copyright (c) LobeHub. https://github.com/lobehub/lobe-icons
+- LinkedIn, MySQL, PostgreSQL, Python y Kaggle: Devicon, licencia MIT, Copyright (c) 2015 konpa. https://github.com/devicons/devicon
+- Iconos de línea: Lucide, licencia ISC, Copyright (c) Lucide Icons and Contributors. https://github.com/lucide-icons/lucide
+
+Los logos y las marcas pertenecen a sus dueños. Aquí solo identifican las herramientas que uso.
